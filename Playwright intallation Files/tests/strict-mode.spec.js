@@ -14,7 +14,7 @@ test('Practice strict mode and locator uniqueness', async ({ page }) => {
     const totalElements = await loginElements.count();
 
     console.log('Total elements matching Login:', totalElements);
-    //await loginElements.click();
+    //await loginElements.click();//here it cannot decide which to select among two login
 
     // Locate the Login heading uniquely
     const loginHeading = page.getByRole('heading', { name: 'Login' });
